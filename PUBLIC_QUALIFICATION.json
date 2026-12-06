@@ -1,0 +1,197 @@
+{
+  "authority": "NONE_CONFERRED",
+  "cli_report": {
+    "authority": "NONE_CONFERRED",
+    "capability_candidate_count": 26,
+    "cleared_hardwalls": 0,
+    "contradictory_claim_groups": [],
+    "dataset_scope": "SYNTHETIC_REQUIREMENTS_PUBLIC_CAPABILITY_CATALOG",
+    "external_head_authenticated": false,
+    "external_trust_status": "EXTERNAL_INTERFACE_UNAVAILABLE",
+    "head_comparison": "NOT_REQUESTED",
+    "head_sha256": "SENTINEL_GENESIS",
+    "implementation_pin_count": 5,
+    "independent_provider_count": 0,
+    "posture": "accounting_only",
+    "production_clearance": false,
+    "qualified_provider_count": 0,
+    "record_count": 0,
+    "requirement_count": 18,
+    "schema_version": "0.8.0",
+    "stale_support_decisions": [],
+    "subsystem_count": 12,
+    "withdrawn_records": []
+  },
+  "composition": [
+    {
+      "methods": 17,
+      "mode": "ordinary",
+      "passed": true
+    },
+    {
+      "methods": 17,
+      "mode": "optimized",
+      "passed": true
+    }
+  ],
+  "core_suites": [
+    {
+      "exit_code": 0,
+      "methods": 17,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R01"
+    },
+    {
+      "exit_code": 0,
+      "methods": 16,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R02"
+    },
+    {
+      "exit_code": 0,
+      "methods": 30,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R03"
+    },
+    {
+      "exit_code": 0,
+      "methods": 9,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R03-repair"
+    },
+    {
+      "exit_code": 0,
+      "methods": 17,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R04"
+    },
+    {
+      "exit_code": 0,
+      "methods": 14,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R05"
+    },
+    {
+      "exit_code": 0,
+      "methods": 26,
+      "mode": "-B",
+      "passed": true,
+      "suite": "R06"
+    },
+    {
+      "exit_code": 0,
+      "methods": 17,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R01"
+    },
+    {
+      "exit_code": 0,
+      "methods": 16,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R02"
+    },
+    {
+      "exit_code": 0,
+      "methods": 30,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R03"
+    },
+    {
+      "exit_code": 0,
+      "methods": 9,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R03-repair"
+    },
+    {
+      "exit_code": 0,
+      "methods": 17,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R04"
+    },
+    {
+      "exit_code": 0,
+      "methods": 14,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R05"
+    },
+    {
+      "exit_code": 0,
+      "methods": 26,
+      "mode": "-OB",
+      "passed": true,
+      "suite": "R06"
+    }
+  ],
+  "environment": {
+    "machine": "x86_64",
+    "platform": "Linux",
+    "python": "3.13.5"
+  },
+  "external_trust": "OUTSIDE_SCOPE",
+  "mutation_controls": [
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "disable-manifest-pin"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "disable-member-digest"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "ignore-conflict"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "ignore-stale-support"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "merge-evidence-classes"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "inflate-independence"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "ignore-expected-head"
+    },
+    {
+      "control_exit_code": 0,
+      "detected": true,
+      "mutant_exit_code": 1,
+      "mutation": "false-clearance"
+    }
+  ],
+  "production_clearance": false,
+  "publication_authorized": false,
+  "scope": "Fresh local public-preview core tests; not independent certification",
+  "successful_regression_executions": 292
+}

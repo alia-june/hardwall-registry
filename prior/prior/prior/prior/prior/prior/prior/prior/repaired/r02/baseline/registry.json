@@ -1,0 +1,280 @@
+{
+  "authority": "NONE_CONFERRED",
+  "decisions": [],
+  "occurrences": [
+    {
+      "affected_scope": "independent interpretation and reevaluation of archived discovery predicates",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-001",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_outstanding",
+      "requirement_id": "HWR-C001",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 2"
+    },
+    {
+      "affected_scope": "independent witness qualification, authentication and custody",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-002",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_outstanding",
+      "requirement_id": "HWR-C002",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 3"
+    },
+    {
+      "affected_scope": "qualification of resource consumption under permitted input bounds",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-003",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_unqualified",
+      "requirement_id": "HWR-C003",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 4"
+    },
+    {
+      "affected_scope": "qualification under hostile filesystem concurrency",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-004",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_unqualified",
+      "requirement_id": "HWR-C004",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 5"
+    },
+    {
+      "affected_scope": "qualification of interruption and recovery under physical power loss",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-005",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_unqualified",
+      "requirement_id": "HWR-C005",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 6"
+    },
+    {
+      "affected_scope": "qualification on Windows",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-006",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_unqualified",
+      "requirement_id": "HWR-C006",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 7"
+    },
+    {
+      "affected_scope": "qualification of live evidence acquisition",
+      "evidence_status": "reported_not_independently_verified",
+      "id": "HWO-007",
+      "instrument_id": "discovery-validator",
+      "instrument_version": "0.5.0",
+      "observed_status": "reported_unqualified",
+      "requirement_id": "HWR-C007",
+      "source_id": "SRC-001",
+      "source_lines": "Synthetic example line 8"
+    }
+  ],
+  "posture": "accounting_only",
+  "production_clearance": false,
+  "qualified_providers": [],
+  "registry_id": "hardwall-registry",
+  "requirements": [
+    {
+      "candidate_subsystem": "HWS-C010",
+      "cause_key": "independent-discovery-policy-reevaluation",
+      "class": "capability",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C001",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "independent interpretation and reevaluation of archived discovery predicates",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "independent interpretation and reevaluation of archived discovery predicates"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C004",
+      "cause_key": "independent-witness-authentication",
+      "class": "trust",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C002",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "independent witness qualification, authentication and custody",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "independent witness qualification, authentication and custody"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C009",
+      "cause_key": "memory-consumption-qualification",
+      "class": "environment",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C003",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "qualification of resource consumption under permitted input bounds",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "qualification of resource consumption under permitted input bounds"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C007",
+      "cause_key": "hostile-filesystem-concurrency",
+      "class": "environment",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C004",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "qualification under hostile filesystem concurrency",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "qualification under hostile filesystem concurrency"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C005",
+      "cause_key": "physical-power-loss",
+      "class": "environment",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C005",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "qualification of interruption and recovery under physical power loss",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "qualification of interruption and recovery under physical power loss"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C009",
+      "cause_key": "windows-compatibility",
+      "class": "environment",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C006",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "qualification on Windows",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "qualification on Windows"
+      ]
+    },
+    {
+      "candidate_subsystem": "HWS-C001",
+      "cause_key": "live-acquisition",
+      "class": "environment",
+      "existing_provider": "SENTINEL_UNRESOLVED",
+      "id": "HWR-C007",
+      "permitted_alternatives": [],
+      "qualification_status": "not_established",
+      "required_capability": "qualification of live evidence acquisition",
+      "status": "candidate",
+      "unresolved_conditions": [
+        "qualification of live evidence acquisition"
+      ]
+    }
+  ],
+  "reserved_identifiers": [
+    {
+      "id": "HARDWALL-001",
+      "status": "SENTINEL_DEFINITION_NOT_IMPORTED"
+    },
+    {
+      "id": "HARDWALL-002",
+      "status": "SENTINEL_DEFINITION_NOT_IMPORTED"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "source": {
+    "evidence_status": "reported_not_independently_verified",
+    "filename": "EXAMPLE_SOURCE.txt",
+    "id": "SRC-001",
+    "project": "discovery-validator",
+    "sha256": "8f39040536724b5e721ca1bbe77c0d2b0a1f2282d333fdd12faedef3306830ad",
+    "version": "0.5.0"
+  },
+  "subsystems": [
+    {
+      "id": "HWS-C001",
+      "name": "evidence-acquisition",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C002",
+      "name": "provenance-and-continuity",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C003",
+      "name": "authority-and-scope",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C004",
+      "name": "independent-trust",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C005",
+      "name": "transaction-and-recovery",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C006",
+      "name": "artifact-assurance",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C007",
+      "name": "controlled-media-and-storage",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C008",
+      "name": "adapter-and-interlock",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C009",
+      "name": "environment-qualification",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C010",
+      "name": "validation-and-test-instrumentation",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C011",
+      "name": "governed-transport",
+      "providers": [],
+      "status": "candidate"
+    },
+    {
+      "id": "HWS-C012",
+      "name": "production-admission",
+      "providers": [],
+      "status": "candidate"
+    }
+  ]
+}

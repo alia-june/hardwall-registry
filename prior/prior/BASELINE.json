@@ -1,0 +1,22 @@
+{
+  "capability_inventory.json": "3f5769de6b5086b936339d6352808d37d8befb8aabf86b37e0d21fce0909ead5",
+  "capability_registry.py": "2e95ec47d6a7cd9b813d3f3ea6d4da0aa59ec55386748cec7c986da8881de4f1",
+  "prior/prior/prior/prior/prior/repaired/r02/baseline/EXAMPLE_SOURCE.txt": "8f39040536724b5e721ca1bbe77c0d2b0a1f2282d333fdd12faedef3306830ad",
+  "prior/prior/prior/prior/prior/repaired/r02/baseline/registry.json": "4d746f2b0abc3a3e84ebccdabf57780592006f9c05bce017b8e33fd7709e9466",
+  "prior/prior/prior/prior/prior/repaired/r02/baseline/registry.py": "9183f7b9148018642ef1d535d4711e8161e4245acbcc0978ed27072112d0ab0e",
+  "prior/prior/prior/prior/prior/repaired/r02/baseline/test_registry.py": "94a558a3a00a2f78f465e880d6c1cb7a7bcf8b1599983ceb51839e181e1ad210",
+  "prior/prior/prior/prior/prior/repaired/r02/baseline_manifest.json": "8eb6f38869a5390086bf30ea1ab3fa4fec7672701b832bca2f1a37d3c985638f",
+  "prior/prior/prior/prior/prior/repaired/r02/historical.py": "0199e6803eda8b5453481166fa0dac2bdd33783cdd61ec6860f3f61bc4820082",
+  "prior/prior/prior/prior/prior/repaired/r02/historical_registry.json": "a739225d5021c66703b38e0a5b629abd5f4da89bb6b774f4b63ff625bb9da53e",
+  "prior/prior/prior/prior/prior/repaired/r02/test_historical.py": "7fdb3a70af3e61893e820a09ff03c94c3fa701077cd361325c2c0fdbb383222a",
+  "prior/prior/prior/prior/prior/repaired/r02_manifest.json": "063dc2350c37fb26de78f72dc5bd20639905362c53a979820fc5a084bf9f47c6",
+  "prior/prior/prior/prior/prior/repaired/relationships.json": "c1be38d37b7119a45274c7ce8b84e78ae7607f0fbbeb6b841d420bd3589a77ad",
+  "prior/prior/prior/prior/prior/repaired/relationships.py": "768d7b990f210fa0a23bfcf9bc23cd551feafbc01d51ce8b5883227545adaa2c",
+  "prior/prior/prior/prior/prior/repaired/test_relationships.py": "d2a27d7a0e840cc8c8c5110e3f5903d4e1a95222df384fc6e77537417595c492",
+  "prior/prior/prior/prior/prior/test_repair.py": "d7e3a23d47df9bc3d74ccfc18b1b8db03b63c138b01be5d46e56e7ebb43926bd",
+  "prior/prior/prior/prior/resource_guard.py": "6e9339d09e283016f7cdfbe5c994cf6567ec15f814a95cd0fd4216f69c22667a",
+  "prior/prior/upstream/UPSTREAM_LICENSE": "c2ce610232935d07cfe561e39258a976b55bc5312f669472d1f0e8bd37fa270d",
+  "prior/prior/upstream/ledger_glue.py": "aeba4ca6a6349861373b8bb682992e05c7a2dee357cfb6bef13bb7e8155b3e4d",
+  "prior/prior/upstream/obligations.py": "be3979c485799c3631a782f629e62dd89c14bb22f4d3ea56ddc572178638f264",
+  "test_capability_registry.py": "0223b5e651b65007c56e190d1fe9985c5f46cfad340211448ab03bca1737537e"
+}

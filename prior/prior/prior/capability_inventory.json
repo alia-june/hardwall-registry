@@ -1,0 +1,484 @@
+{
+  "schema_version": "0.4.0",
+  "posture": "accounting_only",
+  "authority": "NONE_CONFERRED",
+  "production_clearance": false,
+  "sources": [
+    {
+      "source_id": "discovery",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/discovery-verification-tools/README.md",
+      "digest_kind": "git_blob_sha1",
+      "digest": "13d6ac62bf456e4523d3b3207fba65f80f00f6dd"
+    },
+    {
+      "source_id": "workspace",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/workspace-evidence-tools/README.md",
+      "digest_kind": "git_blob_sha1",
+      "digest": "9c3f8784d11c8a1f8e54704b24d2e493a5d850a8"
+    },
+    {
+      "source_id": "recovery",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/recovery-data-tools/README.md",
+      "digest_kind": "git_blob_sha1",
+      "digest": "386070dc29745159ace5a9094c99286ce8558474"
+    },
+    {
+      "source_id": "handshake",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/offline-handshake-review/README.md",
+      "digest_kind": "git_blob_sha1",
+      "digest": "d9f6cd072cf27c4844fbb3192ac4007f099fd402"
+    },
+    {
+      "source_id": "sf-application",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/sf-api-application/README.md",
+      "digest_kind": "git_blob_sha1",
+      "digest": "feba4a63204e1ecf0bd74d9af8828bb7b813cd92"
+    },
+    {
+      "source_id": "discovery-identities",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/discovery-verification-tools/SOURCE-IDENTITIES.json",
+      "digest_kind": "git_blob_sha1",
+      "digest": "6d781f0e96eadab6fcb5a37d912d388331924ca1"
+    },
+    {
+      "source_id": "workspace-identities",
+      "locator": "https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/workspace-evidence-tools/SOURCE-IDENTITIES-TRANCHE-05.json",
+      "digest_kind": "git_blob_sha1",
+      "digest": "6f4d9ad79a33ee18d2260bc7d901c52a169cbdfe"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "archive-verifier",
+      "source_id": "discovery",
+      "interface": "verify",
+      "capability": "restricted archive structural consistency",
+      "proof_ceiling": "No truth, live acquisition or independent witness",
+      "subsystem_candidates": [
+        "HWS-C006"
+      ],
+      "implementation_blob": "fa9d560aa7b84f6311f93f79e827173b3550bdda",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "policy-verifier",
+      "source_id": "discovery",
+      "interface": "evaluate",
+      "capability": "offline discovery predicate reevaluation",
+      "proof_ceiling": "Captured evidence only; independent truth not established",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "789ede8cda21e879dd9d66776688da3d06423620",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [
+        "HWR-C001"
+      ],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "policy-archive-adapter",
+      "source_id": "discovery",
+      "interface": "verify",
+      "capability": "archive and policy composition",
+      "proof_ceiling": "No authentication or finding equivalence",
+      "subsystem_candidates": [
+        "HWS-C006",
+        "HWS-C008",
+        "HWS-C010"
+      ],
+      "implementation_blob": "9f59658651a962bc826bcfda20e170981be1cf25",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [
+        "HWR-C001"
+      ],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "verified-byte-assembly",
+      "source_id": "workspace",
+      "interface": "verify_chunks",
+      "capability": "byte length and digest agreement",
+      "proof_ceiling": "Expected digest requires separate custody",
+      "subsystem_candidates": [
+        "HWS-C006"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "manifest-record-admission",
+      "source_id": "workspace",
+      "interface": "admit_manifest / admit_record_keys",
+      "capability": "metadata and record shape admission",
+      "proof_ceiling": "No filesystem identity",
+      "subsystem_candidates": [
+        "HWS-C006"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "quorum-claim-assessment",
+      "source_id": "workspace",
+      "interface": "evaluate",
+      "capability": "agreement and dissent among supplied claims",
+      "proof_ceiling": "No witness independence or recovery eligibility",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "contextual-evidence-assessment",
+      "source_id": "workspace",
+      "interface": "admit_context / assess",
+      "capability": "context and output consistency",
+      "proof_ceiling": "No execution authenticity or freshness",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "canonical-data-codec",
+      "source_id": "workspace",
+      "interface": "normalize / dumps / bytes_ / sha256 / loads",
+      "capability": "normalize and digest supported values",
+      "proof_ceiling": "No source authenticity",
+      "subsystem_candidates": [
+        "HWS-C006"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "detached-representation-decoder",
+      "source_id": "workspace",
+      "interface": "dwsk009.detached.decode",
+      "capability": "decode verified detached representations",
+      "proof_ceiling": "No native parser resource qualification",
+      "subsystem_candidates": [
+        "HWS-C006"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "linux-object-observation",
+      "source_id": "workspace",
+      "interface": "observe",
+      "capability": "local filesystem metadata observation",
+      "proof_ceiling": "Linux only; no byte identity or future path safety",
+      "subsystem_candidates": [
+        "HWS-C007"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "offline-evidence-validation",
+      "source_id": "workspace",
+      "interface": "units / strict_json / report validators",
+      "capability": "offline report consistency",
+      "proof_ceiling": "No actual execution or unique test identity",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "persistent-obligation-ledger",
+      "source_id": "workspace",
+      "interface": "initialize / begin / advance / pending",
+      "capability": "persist modeled obligations",
+      "proof_ceiling": "Caller claims only; owned scratch database",
+      "subsystem_candidates": [
+        "HWS-C005"
+      ],
+      "implementation_blob": "105750210b7618c5e97ea24638fb76ab2568e685",
+      "local_member": "prior/upstream/obligations.py",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "ledger-transaction-glue",
+      "source_id": "workspace",
+      "interface": "initialize / begin / advance / pending",
+      "capability": "guard transaction entry",
+      "proof_ceiling": "Python 3.12+; exclusive owned connection required",
+      "subsystem_candidates": [
+        "HWS-C005",
+        "HWS-C008"
+      ],
+      "implementation_blob": "ce68a8f9acc807192adfc7c58e06e2d5eb2f9795",
+      "local_member": "prior/upstream/ledger_glue.py",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "opaque-descriptor",
+      "source_id": "recovery",
+      "interface": "describe",
+      "capability": "type description",
+      "proof_ceiling": "Does not inspect contents",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "bounded-json-copy",
+      "source_id": "recovery",
+      "interface": "copy_json",
+      "capability": "bounded JSON value copy",
+      "proof_ceiling": "No hostile input sandbox",
+      "subsystem_candidates": [
+        "HWS-C009"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "graph-inspection",
+      "source_id": "recovery",
+      "interface": "inspect_graph",
+      "capability": "bounded object graph inspection",
+      "proof_ceiling": "Counts do not predict copy cost",
+      "subsystem_candidates": [
+        "HWS-C009"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "checked-structural-copy",
+      "source_id": "recovery",
+      "interface": "checked_copy",
+      "capability": "copy supported graph preserving sharing",
+      "proof_ceiling": "Trusted interpreter and stable inputs",
+      "subsystem_candidates": [
+        "HWS-C009"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "exception-normalization",
+      "source_id": "recovery",
+      "interface": "normalize_exception",
+      "capability": "fixed exception diagnostic",
+      "proof_ceiling": "No retry authorization",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "native-byte-copy",
+      "source_id": "recovery",
+      "interface": "bc_copy",
+      "capability": "copy caller-owned byte regions",
+      "proof_ceiling": "No memory ownership validation",
+      "subsystem_candidates": [
+        "HWS-C007"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "native-size-descriptor",
+      "source_id": "recovery",
+      "interface": "sd_describe",
+      "capability": "format caller supplied size",
+      "proof_ceiling": "Does not verify size",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "offline-handshake-review",
+      "source_id": "handshake",
+      "interface": "v0.8.0 offline kit",
+      "capability": "offline transcript and supplied pin consistency",
+      "proof_ceiling": "No live authentication; newer versions withheld",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "propositions-countermodels",
+      "source_id": "sf-application",
+      "interface": "SENTINEL_INTERFACE_NOT_INSPECTED",
+      "capability": "finite countermodels",
+      "proof_ceiling": "Research propositions only",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "synthetic-harness-toolkit",
+      "source_id": "sf-application",
+      "interface": "SENTINEL_INTERFACE_NOT_INSPECTED",
+      "capability": "report completeness checks",
+      "proof_ceiling": "No proof actual execution",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "observational-ambiguity",
+      "source_id": "sf-application",
+      "interface": "SENTINEL_INTERFACE_NOT_INSPECTED",
+      "capability": "modeled indistinguishable histories",
+      "proof_ceiling": "Finite model only",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "checkpoint-consistency-lab",
+      "source_id": "sf-application",
+      "interface": "SENTINEL_INTERFACE_NOT_INSPECTED",
+      "capability": "modeled interrupted checkpoint consistency",
+      "proof_ceiling": "No physical storage durability",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    },
+    {
+      "candidate_id": "bounded-allocation-lab",
+      "source_id": "sf-application",
+      "interface": "SENTINEL_INTERFACE_NOT_INSPECTED",
+      "capability": "modeled allocation and replay",
+      "proof_ceiling": "No actual resource entitlement",
+      "subsystem_candidates": [
+        "HWS-C010"
+      ],
+      "implementation_blob": "SENTINEL_SOURCE_NOT_PINNED",
+      "local_member": "SENTINEL_NOT_COMPARED",
+      "requirement_links": [],
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "authority": "NONE_CONFERRED",
+      "production_clearance": false
+    }
+  ],
+  "external_dependencies": [
+    {
+      "dependency_id": "external-trust",
+      "subsystem_reference": "HWS-C004",
+      "status": "EXTERNAL_INTERFACE_UNAVAILABLE",
+      "implementation_scope": "OUTSIDE_REGISTRY",
+      "provider": "SENTINEL_NOT_ADMITTED"
+    }
+  ]
+}

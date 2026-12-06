@@ -1,0 +1,216 @@
+{
+  "authority": "NONE_CONFERRED",
+  "posture": "accounting_only",
+  "production_clearance": false,
+  "relationships": [
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both source descriptions identify missing original transcript evidence.",
+      "evidence": [
+        {
+          "endpoint": "example-archive/HW-001",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        },
+        {
+          "endpoint": "example-archive/HW-002",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        }
+      ],
+      "id": "HWL-C001",
+      "kind": "OVERLAPS",
+      "left": "example-archive/HW-001",
+      "left_exclusions": "Historical genealogy, broader primary-source search",
+      "missing_evidence": "Exact original artifacts and verified scope comparison",
+      "production_clearance": false,
+      "right": "example-archive/HW-002",
+      "right_exclusions": "Specific unavailable raw bytes, variants and hash-chain verification",
+      "shared_scope": "Original evidence acquisition and verification",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Witness authentication and original trust establishment both require a defensible identity basis.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C002",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-01",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C002",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C002",
+      "left_exclusions": "Witness-specific authentication and qualification",
+      "missing_evidence": "Authenticated enrollment and witness-specific contracts",
+      "production_clearance": false,
+      "right": "independent-trust/HW-01",
+      "right_exclusions": "Original authority and wider enrollment contract",
+      "shared_scope": "Identity evidence and enrollment review",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both requirements explicitly refer to custody.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C002",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C003",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C002",
+      "left_exclusions": "Witness qualification and authentication",
+      "missing_evidence": "Custody objects, owners, retention and separation contract",
+      "production_clearance": false,
+      "right": "independent-trust/HW-02",
+      "right_exclusions": "Credential and continuity record custody",
+      "shared_scope": "Protected custody for witness-related evidence, subject to scope review",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Raw custody and protected custody share a custody concern, not necessarily an implementation.",
+      "evidence": [
+        {
+          "endpoint": "example-archive/HW-002",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        },
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C004",
+      "kind": "OVERLAPS",
+      "left": "example-archive/HW-002",
+      "left_exclusions": "Historical artifact availability and original evidence verification",
+      "missing_evidence": "Asset-specific custody and access contracts",
+      "production_clearance": false,
+      "right": "independent-trust/HW-02",
+      "right_exclusions": "Separate protection of credentials and continuity records",
+      "shared_scope": "Custody and provenance requirements",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both require recovery qualification, in distinct failure and authority scopes.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C005",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-07",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C005",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C005",
+      "left_exclusions": "Physical power-loss interruption",
+      "missing_evidence": "Failure model and recovery proof requirements for each domain",
+      "production_clearance": false,
+      "right": "independent-trust/HW-07",
+      "right_exclusions": "Recovery of trust infrastructure itself",
+      "shared_scope": "Recovery qualification methodology",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: R02 records platform verification in the release boundary and a separate Windows qualification lead.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C006",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "recovery-framework/HARDWALL-002",
+          "locator": "Synthetic fixture HRS-002",
+          "source_id": "HRS-002"
+        }
+      ],
+      "id": "HWL-C006",
+      "kind": "UNRESOLVED",
+      "left": "discovery-validator/HWR-C006",
+      "left_exclusions": "Discovery Validator version-specific Windows behavior",
+      "missing_evidence": "Original release contract, exact recovery build and Windows test profile",
+      "production_clearance": false,
+      "right": "recovery-framework/HARDWALL-002",
+      "right_exclusions": "Release disclosure, rights, platform and licensing conditions",
+      "shared_scope": "Potential shared Windows test instrumentation",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both concern containment in an environment; software filesystem concurrency is not proof of physical mediation.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C004",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-06",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C007",
+      "kind": "UNRESOLVED",
+      "left": "discovery-validator/HWR-C004",
+      "left_exclusions": "Filesystem race conditions",
+      "missing_evidence": "Separate threat models and evidence of a shared predicate",
+      "production_clearance": false,
+      "right": "independent-trust/HW-06",
+      "right_exclusions": "Physical enforcement",
+      "shared_scope": "SENTINEL_UNRESOLVED",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: External continuity anchors and protected continuity records may intersect; no explicit dependency contract in the seed.",
+      "evidence": [
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        },
+        {
+          "endpoint": "independent-trust/HW-04",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C008",
+      "kind": "UNRESOLVED",
+      "left": "independent-trust/HW-02",
+      "left_exclusions": "Credential and continuity record protection",
+      "missing_evidence": "Anchor identity, custody and freshness contract",
+      "production_clearance": false,
+      "right": "independent-trust/HW-04",
+      "right_exclusions": "Detecting coherent rollback",
+      "shared_scope": "Continuity evidence custody review",
+      "state": "candidate_not_established"
+    }
+  ],
+  "schema_version": "0.3.0"
+}

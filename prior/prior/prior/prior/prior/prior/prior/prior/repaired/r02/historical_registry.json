@@ -1,0 +1,346 @@
+{
+  "authority": "NONE_CONFERRED",
+  "followup_leads": [
+    {
+      "detail": "Synthetic follow-up: obtain exact artifact and scoped test evidence.",
+      "requirement_id": "HWR-C001",
+      "source_id": "HRS-006"
+    },
+    {
+      "detail": "Synthetic follow-up: obtain exact artifact and scoped test evidence.",
+      "requirement_id": "HWR-C006",
+      "source_id": "HRS-007"
+    }
+  ],
+  "hardwalls": [
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of HALTED_AT_CONTRACT_BOUNDARY; no actual decision asserted.",
+          "reported_state": "HALTED_AT_CONTRACT_BOUNDARY",
+          "source_id": "HRS-001"
+        },
+        {
+          "detail": "Synthetic illustration of retained; no actual decision asserted.",
+          "reported_state": "retained",
+          "source_id": "HRS-003"
+        }
+      ],
+      "key": "recovery-framework/HARDWALL-001",
+      "namespace": "recovery-framework",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HARDWALL-001",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Authority, canonical API compatibility, isolation, timeout, retry, quarantine, witness, C ABI, typed sentinels and cross-language parity unresolved"
+      ],
+      "scope": "Parent framework contract and release",
+      "subsystem_links": [
+        "HWS-C003",
+        "HWS-C004",
+        "HWS-C008",
+        "HWS-C010"
+      ],
+      "title": "Contract boundary"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of HALTED_AT_RELEASE_BOUNDARY; no actual decision asserted.",
+          "reported_state": "HALTED_AT_RELEASE_BOUNDARY",
+          "source_id": "HRS-002"
+        },
+        {
+          "detail": "Synthetic illustration of reported_scoped_relaxation; no actual decision asserted.",
+          "reported_state": "reported_scoped_relaxation",
+          "source_id": "HRS-003"
+        }
+      ],
+      "key": "recovery-framework/HARDWALL-002",
+      "namespace": "recovery-framework",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HARDWALL-002",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Disclosure, platform verification and release rights are unresolved in the example."
+      ],
+      "scope": "Standalone example components; separate from parent framework",
+      "subsystem_links": [
+        "HWS-C003",
+        "HWS-C009",
+        "HWS-C012"
+      ],
+      "title": "Release boundary"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of active; no actual decision asserted.",
+          "reported_state": "active",
+          "source_id": "HRS-004"
+        }
+      ],
+      "key": "example-archive/HW-001",
+      "namespace": "example-archive",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-001",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Original evidence and authoritative version history are unavailable in the example."
+      ],
+      "scope": "Primary-source attestation and genealogy",
+      "subsystem_links": [
+        "HWS-C001",
+        "HWS-C002"
+      ],
+      "title": "Primary historical source acquisition"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of active; no actual decision asserted.",
+          "reported_state": "active",
+          "source_id": "HRS-004"
+        }
+      ],
+      "key": "example-archive/HW-002",
+      "namespace": "example-archive",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-002",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Required raw evidence is unavailable in the example; byte custody is not established."
+      ],
+      "scope": "Raw-byte authentication and original transcript verification",
+      "subsystem_links": [
+        "HWS-C001",
+        "HWS-C002",
+        "HWS-C006"
+      ],
+      "title": "Raw custody and original transcript verification"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-01",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-01",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Independent enrollment and original authority remain unproved"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C003",
+        "HWS-C004"
+      ],
+      "title": "Initial trust establishment"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-02",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-02",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Credentials and continuity records require separately protected custody"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C002",
+        "HWS-C004",
+        "HWS-C007"
+      ],
+      "title": "Protected custody"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-03",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-03",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Separate processes on one host do not establish physical independence"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C004",
+        "HWS-C009"
+      ],
+      "title": "Failure-domain independence"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-04",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-04",
+      "production_clearance": false,
+      "reported_conditions": [
+        "A consistent historical state may be indistinguishable from the current state without an external anchor"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C002",
+        "HWS-C004",
+        "HWS-C005"
+      ],
+      "title": "Coherent rollback"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-05",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-05",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Previously admitted gates must not continue relying on stale eligibility"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C003",
+        "HWS-C004"
+      ],
+      "title": "Revocation freshness"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-06",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-06",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Software declarations and offline fixtures do not establish physical mediation"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C007",
+        "HWS-C009"
+      ],
+      "title": "Physical containment"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "history": [
+        {
+          "detail": "Synthetic illustration of outstanding_requirement; no actual decision asserted.",
+          "reported_state": "outstanding_requirement",
+          "source_id": "HRS-005"
+        }
+      ],
+      "key": "independent-trust/HW-07",
+      "namespace": "independent-trust",
+      "operational_status": "SENTINEL_UNVERIFIED",
+      "original_id": "HW-07",
+      "production_clearance": false,
+      "reported_conditions": [
+        "Recovery of the trust infrastructure itself requires separate qualification"
+      ],
+      "scope": "Independent Trust requirements; qualification outstanding",
+      "subsystem_links": [
+        "HWS-C004",
+        "HWS-C005"
+      ],
+      "title": "Independent recovery"
+    }
+  ],
+  "merge_decisions": [],
+  "posture": "accounting_only",
+  "production_clearance": false,
+  "qualified_providers": [],
+  "schema_version": "0.2.0",
+  "sources": [
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-001",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-001; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-002",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-002; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-003",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-003; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-004",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-004; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-005",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-005; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-006",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-006; no historical attestation"
+    },
+    {
+      "ceiling": "secondary_report",
+      "id": "HRS-007",
+      "kind": "synthetic_fixture",
+      "locator": "Synthetic example source HRS-007; no historical attestation"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+SYNTHETIC EXAMPLE ONLY — not a historical source or test receipt.
+HWR-C001: independent interpretation and reevaluation of archived discovery predicates — unresolved in this example.
+HWR-C002: independent witness qualification, authentication and custody — unresolved in this example.
+HWR-C003: qualification of resource consumption under permitted input bounds — unresolved in this example.
+HWR-C004: qualification under hostile filesystem concurrency — unresolved in this example.
+HWR-C005: qualification of interruption and recovery under physical power loss — unresolved in this example.
+HWR-C006: qualification on Windows — unresolved in this example.
+HWR-C007: qualification of live evidence acquisition — unresolved in this example.

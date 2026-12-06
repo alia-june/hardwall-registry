@@ -1,0 +1,888 @@
+{
+  "authority": "NONE_CONFERRED",
+  "contracts": [
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C007",
+        "example-archive/HW-001",
+        "example-archive/HW-002"
+      ],
+      "designation": "evidence-acquisition",
+      "direct_candidate_links": [],
+      "draft_scope": "Acquire authorized evidence with explicit source and coverage accounting.",
+      "historical_name": "evidence-acquisition",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C001"
+      ],
+      "namespaces": [
+        "discovery-validator",
+        "example-archive"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C001"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "example-archive/HW-001",
+        "example-archive/HW-002",
+        "independent-trust/HW-02",
+        "independent-trust/HW-04"
+      ],
+      "designation": "provenance-and-continuity",
+      "direct_candidate_links": [],
+      "draft_scope": "Preserve provenance, chronology and continuity claims with explicit evidence ceilings.",
+      "historical_name": "provenance-and-continuity",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C001",
+        "HWL-C004",
+        "HWL-C008"
+      ],
+      "namespaces": [
+        "example-archive",
+        "independent-trust"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C002"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "independent-trust/HW-01",
+        "independent-trust/HW-05",
+        "recovery-framework/HARDWALL-001",
+        "recovery-framework/HARDWALL-002"
+      ],
+      "designation": "authority-and-scope",
+      "direct_candidate_links": [],
+      "draft_scope": "Account for externally established authority and scope without granting either.",
+      "historical_name": "authority-and-scope",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [
+        "independent-trust",
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C003"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "EXTERNAL_DEPENDENCY_ONLY",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C002",
+        "independent-trust/HW-01",
+        "independent-trust/HW-02",
+        "independent-trust/HW-03",
+        "independent-trust/HW-04",
+        "independent-trust/HW-05",
+        "independent-trust/HW-07",
+        "recovery-framework/HARDWALL-001"
+      ],
+      "designation": "external-trust",
+      "direct_candidate_links": [],
+      "draft_scope": "Record dependency on External Trust; implementation and qualification are outside registry scope.",
+      "historical_name": "independent-trust",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C002",
+        "HWL-C003",
+        "HWL-C008"
+      ],
+      "namespaces": [
+        "discovery-validator",
+        "independent-trust",
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C004"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "ledger-transaction-glue",
+        "persistent-obligation-ledger"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C005",
+        "independent-trust/HW-04",
+        "independent-trust/HW-07"
+      ],
+      "designation": "transaction-and-recovery",
+      "direct_candidate_links": [],
+      "draft_scope": "Retain obligations and reconcile interruption and recovery evidence without reinstatement.",
+      "historical_name": "transaction-and-recovery",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C005"
+      ],
+      "namespaces": [
+        "discovery-validator",
+        "independent-trust"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C005"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "archive-verifier",
+        "canonical-data-codec",
+        "detached-representation-decoder",
+        "manifest-record-admission",
+        "policy-archive-adapter",
+        "verified-byte-assembly"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": false,
+      "demand_references": [
+        "example-archive/HW-002"
+      ],
+      "designation": "artifact-assurance",
+      "direct_candidate_links": [],
+      "draft_scope": "Examine artifact structure, integrity and stated commitments without authenticating origin.",
+      "historical_name": "artifact-assurance",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [
+        "example-archive"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C006"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "linux-object-observation",
+        "native-byte-copy"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C004",
+        "independent-trust/HW-02",
+        "independent-trust/HW-06"
+      ],
+      "designation": "controlled-media-and-storage",
+      "direct_candidate_links": [],
+      "draft_scope": "Qualify bounded media access and storage behavior without assuming physical enforcement.",
+      "historical_name": "controlled-media-and-storage",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C007"
+      ],
+      "namespaces": [
+        "discovery-validator",
+        "independent-trust"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C007"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "ledger-transaction-glue",
+        "policy-archive-adapter"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": false,
+      "demand_references": [
+        "recovery-framework/HARDWALL-001"
+      ],
+      "designation": "adapter-and-interlock",
+      "direct_candidate_links": [],
+      "draft_scope": "Compare interface contracts and interlock compatible instruments without implicit dispatch.",
+      "historical_name": "adapter-and-interlock",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C008"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "bounded-json-copy",
+        "checked-structural-copy",
+        "graph-inspection"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C003",
+        "discovery-validator/HWR-C006",
+        "independent-trust/HW-03",
+        "independent-trust/HW-06",
+        "recovery-framework/HARDWALL-002"
+      ],
+      "designation": "environment-qualification",
+      "direct_candidate_links": [],
+      "draft_scope": "Qualify resource limits, platform behavior and failure-domain constraints in stated environments.",
+      "historical_name": "environment-qualification",
+      "implementation_admitted": false,
+      "internal_relationship_references": [
+        "HWL-C006"
+      ],
+      "namespaces": [
+        "discovery-validator",
+        "independent-trust",
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C009"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [
+        "bounded-allocation-lab",
+        "checkpoint-consistency-lab",
+        "contextual-evidence-assessment",
+        "exception-normalization",
+        "native-size-descriptor",
+        "observational-ambiguity",
+        "offline-evidence-validation",
+        "offline-handshake-review",
+        "opaque-descriptor",
+        "propositions-countermodels",
+        "quorum-claim-assessment",
+        "synthetic-harness-toolkit"
+      ],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": true,
+      "demand_references": [
+        "discovery-validator/HWR-C001",
+        "recovery-framework/HARDWALL-001"
+      ],
+      "designation": "validation-and-test-instrumentation",
+      "direct_candidate_links": [
+        {
+          "candidates": [
+            "policy-archive-adapter",
+            "policy-verifier"
+          ],
+          "requirement": "discovery-validator/HWR-C001",
+          "status": "CANDIDATE_MATCH_NOT_QUALIFIED"
+        }
+      ],
+      "draft_scope": "Evaluate declared predicates and test evidence with explicit coverage and proof ceilings.",
+      "historical_name": "validation-and-test-instrumentation",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [
+        "discovery-validator",
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C010"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": false,
+      "demand_references": [],
+      "designation": "governed-transport",
+      "direct_candidate_links": [],
+      "draft_scope": "Account for authorized transport requirements; no transport provider is admitted.",
+      "historical_name": "governed-transport",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C011"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "category_only_candidates": [],
+      "contract_status": "DRAFT_NOT_ADOPTED",
+      "cross_project_review": false,
+      "demand_references": [
+        "recovery-framework/HARDWALL-002"
+      ],
+      "designation": "production-admission",
+      "direct_candidate_links": [],
+      "draft_scope": "Record production admission prerequisites without issuing admission.",
+      "historical_name": "production-admission",
+      "implementation_admitted": false,
+      "internal_relationship_references": [],
+      "namespaces": [
+        "recovery-framework"
+      ],
+      "production_clearance": false,
+      "qualified_providers": [],
+      "subsystem_id": "HWS-C012"
+    }
+  ],
+  "demands": [
+    {
+      "conditions": [
+        "independent interpretation and reevaluation of archived discovery predicates"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C001",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "independent interpretation and reevaluation of archived discovery predicates",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C010"
+      ]
+    },
+    {
+      "conditions": [
+        "independent witness qualification, authentication and custody"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C002",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "independent witness qualification, authentication and custody",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C004"
+      ]
+    },
+    {
+      "conditions": [
+        "qualification of resource consumption under permitted input bounds"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C003",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "qualification of resource consumption under permitted input bounds",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C009"
+      ]
+    },
+    {
+      "conditions": [
+        "qualification under hostile filesystem concurrency"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C004",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "qualification under hostile filesystem concurrency",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C007"
+      ]
+    },
+    {
+      "conditions": [
+        "qualification of interruption and recovery under physical power loss"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C005",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "qualification of interruption and recovery under physical power loss",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C005"
+      ]
+    },
+    {
+      "conditions": [
+        "qualification on Windows"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C006",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "qualification on Windows",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C009"
+      ]
+    },
+    {
+      "conditions": [
+        "qualification of live evidence acquisition"
+      ],
+      "disposition": "RETAINED_UNQUALIFIED",
+      "identity": "discovery-validator/HWR-C007",
+      "kind": "candidate_requirement",
+      "namespace": "discovery-validator",
+      "original_scope": "qualification of live evidence acquisition",
+      "source_references": [
+        "SRC-001"
+      ],
+      "subsystem_references": [
+        "HWS-C001"
+      ]
+    },
+    {
+      "conditions": [
+        "Original evidence and authoritative version history are unavailable in the example."
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "example-archive/HW-001",
+      "kind": "historical_hardwall",
+      "namespace": "example-archive",
+      "original_scope": "Primary-source attestation and genealogy",
+      "source_references": [
+        "HRS-004"
+      ],
+      "subsystem_references": [
+        "HWS-C001",
+        "HWS-C002"
+      ]
+    },
+    {
+      "conditions": [
+        "Required raw evidence is unavailable in the example; byte custody is not established."
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "example-archive/HW-002",
+      "kind": "historical_hardwall",
+      "namespace": "example-archive",
+      "original_scope": "Raw-byte authentication and original transcript verification",
+      "source_references": [
+        "HRS-004"
+      ],
+      "subsystem_references": [
+        "HWS-C001",
+        "HWS-C002",
+        "HWS-C006"
+      ]
+    },
+    {
+      "conditions": [
+        "Independent enrollment and original authority remain unproved"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-01",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C003",
+        "HWS-C004"
+      ]
+    },
+    {
+      "conditions": [
+        "Credentials and continuity records require separately protected custody"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-02",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C002",
+        "HWS-C004",
+        "HWS-C007"
+      ]
+    },
+    {
+      "conditions": [
+        "Separate processes on one host do not establish physical independence"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-03",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C004",
+        "HWS-C009"
+      ]
+    },
+    {
+      "conditions": [
+        "A consistent historical state may be indistinguishable from the current state without an external anchor"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-04",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C002",
+        "HWS-C004",
+        "HWS-C005"
+      ]
+    },
+    {
+      "conditions": [
+        "Previously admitted gates must not continue relying on stale eligibility"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-05",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C003",
+        "HWS-C004"
+      ]
+    },
+    {
+      "conditions": [
+        "Software declarations and offline fixtures do not establish physical mediation"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-06",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C007",
+        "HWS-C009"
+      ]
+    },
+    {
+      "conditions": [
+        "Recovery of the trust infrastructure itself requires separate qualification"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "independent-trust/HW-07",
+      "kind": "historical_hardwall",
+      "namespace": "independent-trust",
+      "original_scope": "Independent Trust requirements; qualification outstanding",
+      "source_references": [
+        "HRS-005"
+      ],
+      "subsystem_references": [
+        "HWS-C004",
+        "HWS-C005"
+      ]
+    },
+    {
+      "conditions": [
+        "Authority, canonical API compatibility, isolation, timeout, retry, quarantine, witness, C ABI, typed sentinels and cross-language parity unresolved"
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "recovery-framework/HARDWALL-001",
+      "kind": "historical_hardwall",
+      "namespace": "recovery-framework",
+      "original_scope": "Parent framework contract and release",
+      "source_references": [
+        "HRS-001",
+        "HRS-003"
+      ],
+      "subsystem_references": [
+        "HWS-C003",
+        "HWS-C004",
+        "HWS-C008",
+        "HWS-C010"
+      ]
+    },
+    {
+      "conditions": [
+        "Disclosure, platform verification and release rights are unresolved in the example."
+      ],
+      "disposition": "SENTINEL_UNVERIFIED",
+      "identity": "recovery-framework/HARDWALL-002",
+      "kind": "historical_hardwall",
+      "namespace": "recovery-framework",
+      "original_scope": "Standalone example components; separate from parent framework",
+      "source_references": [
+        "HRS-002",
+        "HRS-003"
+      ],
+      "subsystem_references": [
+        "HWS-C003",
+        "HWS-C009",
+        "HWS-C012"
+      ]
+    }
+  ],
+  "external_dependencies": [
+    {
+      "dependency_id": "external-trust",
+      "implementation_scope": "OUTSIDE_REGISTRY",
+      "provider": "SENTINEL_NOT_ADMITTED",
+      "status": "EXTERNAL_INTERFACE_UNAVAILABLE",
+      "subsystem_reference": "HWS-C004"
+    }
+  ],
+  "posture": "accounting_only",
+  "production_clearance": false,
+  "relationships": [
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both source descriptions identify missing original transcript evidence.",
+      "evidence": [
+        {
+          "endpoint": "example-archive/HW-001",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        },
+        {
+          "endpoint": "example-archive/HW-002",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        }
+      ],
+      "id": "HWL-C001",
+      "kind": "OVERLAPS",
+      "left": "example-archive/HW-001",
+      "left_exclusions": "Historical genealogy, broader primary-source search",
+      "missing_evidence": "Exact original artifacts and verified scope comparison",
+      "production_clearance": false,
+      "right": "example-archive/HW-002",
+      "right_exclusions": "Specific unavailable raw bytes, variants and hash-chain verification",
+      "shared_scope": "Original evidence acquisition and verification",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Witness authentication and original trust establishment both require a defensible identity basis.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C002",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-01",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C002",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C002",
+      "left_exclusions": "Witness-specific authentication and qualification",
+      "missing_evidence": "Authenticated enrollment and witness-specific contracts",
+      "production_clearance": false,
+      "right": "independent-trust/HW-01",
+      "right_exclusions": "Original authority and wider enrollment contract",
+      "shared_scope": "Identity evidence and enrollment review",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both requirements explicitly refer to custody.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C002",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C003",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C002",
+      "left_exclusions": "Witness qualification and authentication",
+      "missing_evidence": "Custody objects, owners, retention and separation contract",
+      "production_clearance": false,
+      "right": "independent-trust/HW-02",
+      "right_exclusions": "Credential and continuity record custody",
+      "shared_scope": "Protected custody for witness-related evidence, subject to scope review",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Raw custody and protected custody share a custody concern, not necessarily an implementation.",
+      "evidence": [
+        {
+          "endpoint": "example-archive/HW-002",
+          "locator": "Synthetic fixture HRS-004",
+          "source_id": "HRS-004"
+        },
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C004",
+      "kind": "OVERLAPS",
+      "left": "example-archive/HW-002",
+      "left_exclusions": "Historical artifact availability and original evidence verification",
+      "missing_evidence": "Asset-specific custody and access contracts",
+      "production_clearance": false,
+      "right": "independent-trust/HW-02",
+      "right_exclusions": "Separate protection of credentials and continuity records",
+      "shared_scope": "Custody and provenance requirements",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both require recovery qualification, in distinct failure and authority scopes.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C005",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-07",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C005",
+      "kind": "OVERLAPS",
+      "left": "discovery-validator/HWR-C005",
+      "left_exclusions": "Physical power-loss interruption",
+      "missing_evidence": "Failure model and recovery proof requirements for each domain",
+      "production_clearance": false,
+      "right": "independent-trust/HW-07",
+      "right_exclusions": "Recovery of trust infrastructure itself",
+      "shared_scope": "Recovery qualification methodology",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: R02 records platform verification in the release boundary and a separate Windows qualification lead.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C006",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "recovery-framework/HARDWALL-002",
+          "locator": "Synthetic fixture HRS-002",
+          "source_id": "HRS-002"
+        }
+      ],
+      "id": "HWL-C006",
+      "kind": "UNRESOLVED",
+      "left": "discovery-validator/HWR-C006",
+      "left_exclusions": "Discovery Validator version-specific Windows behavior",
+      "missing_evidence": "Original release contract, exact recovery build and Windows test profile",
+      "production_clearance": false,
+      "right": "recovery-framework/HARDWALL-002",
+      "right_exclusions": "Release disclosure, rights, platform and licensing conditions",
+      "shared_scope": "Potential shared Windows test instrumentation",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: Both concern containment in an environment; software filesystem concurrency is not proof of physical mediation.",
+      "evidence": [
+        {
+          "endpoint": "discovery-validator/HWR-C004",
+          "locator": "Synthetic fixture SRC-001",
+          "source_id": "SRC-001"
+        },
+        {
+          "endpoint": "independent-trust/HW-06",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C007",
+      "kind": "UNRESOLVED",
+      "left": "discovery-validator/HWR-C004",
+      "left_exclusions": "Filesystem race conditions",
+      "missing_evidence": "Separate threat models and evidence of a shared predicate",
+      "production_clearance": false,
+      "right": "independent-trust/HW-06",
+      "right_exclusions": "Physical enforcement",
+      "shared_scope": "SENTINEL_UNRESOLVED",
+      "state": "candidate_not_established"
+    },
+    {
+      "authority": "NONE_CONFERRED",
+      "basis": "Synthetic example: External continuity anchors and protected continuity records may intersect; no explicit dependency contract in the seed.",
+      "evidence": [
+        {
+          "endpoint": "independent-trust/HW-02",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        },
+        {
+          "endpoint": "independent-trust/HW-04",
+          "locator": "Synthetic fixture HRS-005",
+          "source_id": "HRS-005"
+        }
+      ],
+      "id": "HWL-C008",
+      "kind": "UNRESOLVED",
+      "left": "independent-trust/HW-02",
+      "left_exclusions": "Credential and continuity record protection",
+      "missing_evidence": "Anchor identity, custody and freshness contract",
+      "production_clearance": false,
+      "right": "independent-trust/HW-04",
+      "right_exclusions": "Detecting coherent rollback",
+      "shared_scope": "Continuity evidence custody review",
+      "state": "candidate_not_established"
+    }
+  ],
+  "schema_version": "0.5.0",
+  "summary": {
+    "candidate_requirement_count": 7,
+    "cleared_hardwalls": 0,
+    "confirmed_equivalence_count": 0,
+    "cross_project_review_count": 8,
+    "demand_count": 18,
+    "direct_requirement_link_count": 1,
+    "historical_count": 11,
+    "merged_nodes": 0,
+    "qualified_provider_count": 0,
+    "subsystem_count": 12
+  }
+}
