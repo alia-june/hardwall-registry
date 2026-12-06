@@ -1,0 +1,42 @@
+{
+  "authority": "NONE_CONFERRED",
+  "base_commit": "94eb1ae03c9bf6fb477ea1db638a218c4860ed07",
+  "cleared_hardwalls": 0,
+  "environment": {
+    "machine": "x86_64",
+    "platform": "Linux",
+    "python": "3.13.5"
+  },
+  "final_pass": {
+    "logs": {
+      "optimized.log": "test_complete_report_after_failure (__main__.AccountingTests.test_complete_report_after_failure) ... ok\ntest_contract_counts (__main__.AccountingTests.test_contract_counts) ... ok\ntest_duplicate (__main__.AccountingTests.test_duplicate) ... ok\ntest_exact_count (__main__.AccountingTests.test_exact_count) ... ok\ntest_failed_skipped_expected_failure (__main__.AccountingTests.test_failed_skipped_expected_failure) ... ok\ntest_missing_footer (__main__.AccountingTests.test_missing_footer) ... ok\ntest_nonzero_exit (__main__.AccountingTests.test_nonzero_exit) ... ok\ntest_real_child (__main__.AccountingTests.test_real_child) ... ok\ntest_real_timeout (__main__.AccountingTests.test_real_timeout) ... ok\ntest_start_failure (__main__.AccountingTests.test_start_failure) ... ok\ntest_stdout_not_evidence (__main__.AccountingTests.test_stdout_not_evidence) ... ok\ntest_timeout_never_credited (__main__.AccountingTests.test_timeout_never_credited) ... ok\ntest_under_and_over (__main__.AccountingTests.test_under_and_over) ... ok\ntest_zero (__main__.AccountingTests.test_zero) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 5.808s\n\nOK\n",
+      "ordinary.log": "test_complete_report_after_failure (__main__.AccountingTests.test_complete_report_after_failure) ... ok\ntest_contract_counts (__main__.AccountingTests.test_contract_counts) ... ok\ntest_duplicate (__main__.AccountingTests.test_duplicate) ... ok\ntest_exact_count (__main__.AccountingTests.test_exact_count) ... ok\ntest_failed_skipped_expected_failure (__main__.AccountingTests.test_failed_skipped_expected_failure) ... ok\ntest_missing_footer (__main__.AccountingTests.test_missing_footer) ... ok\ntest_nonzero_exit (__main__.AccountingTests.test_nonzero_exit) ... ok\ntest_real_child (__main__.AccountingTests.test_real_child) ... ok\ntest_real_timeout (__main__.AccountingTests.test_real_timeout) ... ok\ntest_start_failure (__main__.AccountingTests.test_start_failure) ... ok\ntest_stdout_not_evidence (__main__.AccountingTests.test_stdout_not_evidence) ... ok\ntest_timeout_never_credited (__main__.AccountingTests.test_timeout_never_credited) ... ok\ntest_under_and_over (__main__.AccountingTests.test_under_and_over) ... ok\ntest_zero (__main__.AccountingTests.test_zero) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 5.876s\n\nOK\n"
+    },
+    "optimized": {
+      "exit_code": 0,
+      "methods": 14,
+      "passed": true
+    },
+    "ordinary": {
+      "exit_code": 0,
+      "methods": 14,
+      "passed": true
+    },
+    "total_method_executions": 28
+  },
+  "full_registry_regression": "NOT_RUN",
+  "initial_pass": {
+    "cause": "footer regex lacked multiline anchoring; real unittest child reports rejected",
+    "credited": 0,
+    "failure_subtests_each_mode": 2,
+    "optimized_methods": 14,
+    "ordinary_methods": 14
+  },
+  "production_clearance": false,
+  "reason": "Network clone unavailable in local execution environment; exact public source inspected through GitHub connector. Focused tests executed against new runner only.",
+  "scope": "R09 focused regression-accounting candidate; not full registry qualification",
+  "source_sha256": {
+    "run_core_regression.py": "10003bd5e7c0304a961d33a376374f55e7a6ca1daf0581f7d19f3c9ec216eb98",
+    "test_regression_accounting.py": "c26171fb1174e120f315f96168f57ae0fdd79afd6bea62b2573b2ae4bb6ecd31"
+  }
+}
