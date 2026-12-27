@@ -1,3 +1,5 @@
+# Capability Requirements and Architectural Boundary Registry
+
 # Hardwall Registry
 
 **Turn recurring architectural obstructions into inspectable requirements for reusable subsystems.**
